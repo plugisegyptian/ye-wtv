@@ -1,0 +1,8 @@
+:root {
+  --background-blur: 20px;
+  --background-color: rgba(0,0,0,0.3);
+}
+.appMount-2yBXZl {
+  backdrop-filter: blur(var(--background-blur)) brightness(0.9);
+  background-color: var(--background-color);
+}
